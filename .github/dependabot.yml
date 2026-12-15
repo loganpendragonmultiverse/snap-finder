@@ -26,7 +26,7 @@ updates:
   schedule:
     interval: weekly
     day: friday
-    time: 08:45
+    time: '08:45'
     timezone: Etc/UTC
   groups:
     php-tests:
@@ -56,7 +56,7 @@ updates:
   schedule:
     interval: weekly
     day: friday
-    time: 03:15
+    time: '03:15'
     timezone: Etc/UTC
   groups:
     vitest:
