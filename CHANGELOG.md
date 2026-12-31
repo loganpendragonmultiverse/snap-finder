@@ -1,10 +1,15 @@
 # Changelog
 
+## 1.1.4 - 2026-12-30
+
+- Refresh the Laravel and Symfony dependency locks, frontend build tools and workflow dependencies.
+- Retain the self-hosted directory, account and moderation behavior. Existing installations should back up operator data, install the locked dependencies and rebuild frontend assets.
+
+Use PHP 8.3 or later. The release contains a built frontend and does not include an operator database, environment file or credentials.
+
 ## 1.1.3 - 2026-11-16
 
 - Update locked Laravel and Symfony dependencies to patched versions. Composer audit reports no advisories.
-
-## Unreleased
 
 ## 1.1.2 — 2026-10-27
 
