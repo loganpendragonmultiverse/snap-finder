@@ -1,6 +1,6 @@
 # Snap Finder
 
-**Current release v1.1.3.** Forge assessed v1.1.2 for Gold. This maintenance release updates the dependency lock.
+**Current release v1.1.4.** Forge assessed v1.1.2 for Gold. This maintenance release updates backend dependencies and rebuilds the frontend. The directory and account features are unchanged.
 
 Snap Finder is a Snapchat discovery directory you can host yourself. It includes email-verified accounts, categories, moderated listings, reporting, saved profiles, adult-access controls, and account export and deletion.
 
